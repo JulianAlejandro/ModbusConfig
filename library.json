@@ -1,0 +1,8 @@
+{
+  "name": "ModbusConfig",
+  "version": "0.1.0",
+  "description": "Transport-agnostic Modbus configuration model, ports and provider",
+  "build": {
+    "srcDir": "src"
+  }
+}
